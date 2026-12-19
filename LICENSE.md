@@ -1,52 +1,49 @@
 # License Overview
 
-## Assets License (CC BY 4.0)
+## Assets License (All Rights Reserved)
+
+All Rights Reserved
+
+Copyright (c) 2025 Wither_Redstone
 
 This license applies to any files under the following directories:
 
 - `./src/main/resources/assets/`
 
-The assets in this directory are licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
-
-You are free to:
-
-- **Share** — copy and redistribute the material in any medium or format
-- **Adapt** — remix, transform, and build upon the material for any purpose, even commercially
-
-Under the following terms:
-
-- **Attribution** — You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.
-- **No additional restrictions** — You may not apply legal terms or technological measures that legally restrict others from doing anything the license permits.
-
-To view a copy of this license, visit:
-https://creativecommons.org/licenses/by/4.0/
-
-Copyright (c) [Wither_Redstone]
+All rights are reserved by the copyright holder. No part of these assets may be reproduced, distributed, modified, or used in any form or by any means, including but not limited to copying, decompiling, repackaging, or redistributing, without the prior written permission of the copyright holder.
 
 ---
 
-## Code License (MIT)
+## Code License (All Rights Reserved)
 
-All other files are licensed under the MIT License:
+All Rights Reserved
 
-MIT License
+Copyright (c) 2025 Wither_Redstone
 
-Copyright (c) [Wither_Redstone]
+All other files are also licensed under All Rights Reserved.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+All rights are reserved by the copyright holder. No part of this software may be reproduced, distributed, modified, or used in any form or by any means, including but not limited to copying, decompiling, repackaging, or redistributing, without the prior written permission of the copyright holder.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+---
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+## Additional Permissions
+
+Notwithstanding the above, the copyright holder grants the following additional permissions:
+
+**You ARE allowed to:**
+
+- Include this mod in modpacks, both public and private, without prior permission.
+- Use this mod on public or private Minecraft servers.
+- Distribute unmodified copies of this mod, provided that:
+  - The mod is distributed free of charge.
+  - Proper credit is given to the original author.
+  - A link to the original download page is included.
+- Create and distribute videos, streams, screenshots, and other media featuring this mod, including monetized content.
+
+**You are NOT allowed to:**
+
+- Redistribute modified versions of this mod without prior written permission.
+- Use assets (textures, models, sounds, etc.) from this mod in your own project without prior written permission.
+- Reupload this mod to other websites or platforms without prior written permission.
+- Sell this mod or any modified version of it.
+- Claim this mod or any of its assets as your own work.

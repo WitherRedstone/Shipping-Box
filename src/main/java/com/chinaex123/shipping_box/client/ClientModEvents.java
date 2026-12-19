@@ -1,8 +1,8 @@
 package com.chinaex123.shipping_box.client;
 
 import com.chinaex123.shipping_box.ShippingBox;
-import com.chinaex123.shipping_box.network.ClientSoldCountCache;
-import com.chinaex123.shipping_box.web.EditorIconCacheManager;
+import com.chinaex123.shipping_box.common.network.ClientSoldCountCache;
+import com.chinaex123.shipping_box.common.web.EditorIconCacheManager;
 import com.mojang.brigadier.CommandDispatcher;
 import net.minecraft.commands.CommandSourceStack;
 import net.minecraft.commands.Commands;

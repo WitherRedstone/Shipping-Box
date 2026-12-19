@@ -1,8 +1,8 @@
 package com.chinaex123.shipping_box.client.menu;
 
-import com.chinaex123.shipping_box.block.entity.ShippingBoxBlockEntity;
+import com.chinaex123.shipping_box.common.block.entity.ShippingBoxBlockEntity;
 import com.chinaex123.shipping_box.client.gui.ShippingBoxLayout;
-import com.chinaex123.shipping_box.init.ModMenuTypes;
+import com.chinaex123.shipping_box.common.init.ModMenuTypes;
 import net.minecraft.client.Minecraft;
 import net.minecraft.core.BlockPos;
 import net.minecraft.network.RegistryFriendlyByteBuf;

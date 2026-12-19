@@ -17,7 +17,7 @@ public interface ICurrencyProvider {
      * @param player 目标玩家
      * @param amount 增加的货币数量
      */
-    void addMoney(ServerPlayer player, int amount);
+    void addMoney(ServerPlayer player, double amount);
 
     /**
      * 获取玩家当前货币数量。
@@ -25,7 +25,7 @@ public interface ICurrencyProvider {
      * @param player 目标玩家
      * @return 玩家的货币数量
      */
-    int getMoney(ServerPlayer player);
+    double getMoney(ServerPlayer player);
 
     /**
      * 设置玩家货币数量。
@@ -33,7 +33,7 @@ public interface ICurrencyProvider {
      * @param player 目标玩家
      * @param amount 要设置的货币数量
      */
-    void setMoney(ServerPlayer player, int amount);
+    void setMoney(ServerPlayer player, double amount);
 
     /**
      * 从玩家扣除货币。
@@ -42,5 +42,5 @@ public interface ICurrencyProvider {
      * @param amount 要扣除的货币数量
      * @return 实际扣除的货币数量（可能小于请求的数量）
      */
-    int removeMoney(ServerPlayer player, int amount);
+    double removeMoney(ServerPlayer player, double amount);
 }

@@ -1,26 +1,23 @@
 package com.chinaex123.shipping_box;
 
-import com.chinaex123.shipping_box.client.screen.AutoShippingBoxScreen;
-import com.chinaex123.shipping_box.client.screen.ShippingBoxScreen;
-import com.chinaex123.shipping_box.attribute.ModAttributes;
-import com.chinaex123.shipping_box.init.ModBlocks;
-import com.chinaex123.shipping_box.block.entity.AutoShippingBoxBlockEntity;
-import com.chinaex123.shipping_box.init.ModBlockEntities;
-import com.chinaex123.shipping_box.config.CommonConfig;
-import com.chinaex123.shipping_box.event.DynamicPricingManager;
-import com.chinaex123.shipping_box.init.ModCreativeTabs;
-import com.chinaex123.shipping_box.init.ModItems;
-import com.chinaex123.shipping_box.init.ModMenuTypes;
-import com.chinaex123.shipping_box.network.ShippingBoxNetworking;
+import com.chinaex123.shipping_box.common.attribute.ModAttributes;
+import com.chinaex123.shipping_box.common.init.ModBlocks;
+import com.chinaex123.shipping_box.common.block.entity.AutoShippingBoxBlockEntity;
+import com.chinaex123.shipping_box.common.init.ModBlockEntities;
+import com.chinaex123.shipping_box.common.config.CommonConfig;
+import com.chinaex123.shipping_box.common.event.DynamicPricingManager;
+import com.chinaex123.shipping_box.common.init.ModCreativeTabs;
+import com.chinaex123.shipping_box.common.init.ModItems;
+import com.chinaex123.shipping_box.common.init.ModMenuTypes;
+import com.chinaex123.shipping_box.common.network.ShippingBoxNetworking;
 import com.chinaex123.shipping_box.client.tooltip.TooltipEventHandler;
-import com.chinaex123.shipping_box.web.WebEditorLocalServer;
+import com.chinaex123.shipping_box.common.web.WebEditorLocalServer;
 import com.mojang.logging.LogUtils;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.level.ServerPlayer;
 import net.neoforged.fml.config.ModConfig;
 import net.neoforged.neoforge.capabilities.Capabilities;
 import net.neoforged.neoforge.capabilities.RegisterCapabilitiesEvent;
-import net.neoforged.neoforge.client.event.RegisterMenuScreensEvent;
 import net.neoforged.neoforge.event.entity.player.PlayerEvent;
 import net.neoforged.neoforge.event.server.ServerStoppingEvent;
 
@@ -29,9 +26,8 @@ import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.Mod;
 import net.neoforged.fml.ModContainer;
 import net.neoforged.neoforge.common.NeoForge;
-import net.neoforged.neoforge.event.server.ServerStartingEvent;
 
-import com.chinaex123.shipping_box.command.ModCommands;
+import com.chinaex123.shipping_box.common.command.ModCommands;
 import net.neoforged.neoforge.event.RegisterCommandsEvent;
 import org.slf4j.Logger;
 

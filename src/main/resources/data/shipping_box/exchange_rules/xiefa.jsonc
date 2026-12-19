@@ -240,7 +240,7 @@
           "season": ["winter"], // spring, summer, autumn, winter, all，必须是数组格式
           "seasonal_only": false, // 仅限当前季节出售，启用的话限制只有"season"设定的季节才会出售
           "add_season_bonus": 30,// 应季时，价格加成%（卖得更贵）
-          "reduce_season_bonus": 20// 非应季时，价格减益%（卖得更便宜）
+          "reduce_season_bonus": 20 // 非应季时，价格减益%（卖得更便宜）
         }
       }
     },

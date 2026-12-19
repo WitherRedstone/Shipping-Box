@@ -12,17 +12,13 @@ import net.minecraft.world.InteractionResultHolder;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.Level;
-import net.neoforged.fml.ModList;
-import net.neoforged.neoforge.event.tick.ServerTickEvent;
 import net.neoforged.bus.api.SubscribeEvent;
+import net.neoforged.fml.ModList;
 import net.neoforged.fml.common.EventBusSubscriber;
+import net.neoforged.neoforge.event.tick.ServerTickEvent;
 import org.jetbrains.annotations.NotNull;
 
-import java.util.ArrayList;
-import java.util.HashMap;
-import java.util.List;
-import java.util.Map;
-import java.util.UUID;
+import java.util.*;
 import java.util.function.Supplier;
 
 /**
@@ -48,9 +44,9 @@ public class ViScriptCoinItemServer extends TooltipItems {
     private static class AnimationState {
 
         /** 兑换开始时的余额 */
-        final int startBalance;
+        final double startBalance;
         /** 兑换物品的总价值 */
-        final int totalValue;
+        final double totalValue;
         /** 实际兑换金额 */
         final int exchangeAmount;
         /** 当前动画步数 */
@@ -65,7 +61,7 @@ public class ViScriptCoinItemServer extends TooltipItems {
          * @param totalValue     兑换物品的总价值
          * @param exchangeAmount 实际兑换金额
          */
-        AnimationState(int startBalance, int totalValue, int exchangeAmount) {
+        AnimationState(double startBalance, double totalValue, int exchangeAmount) {
             this.startBalance = startBalance;
             this.totalValue = totalValue;
             this.exchangeAmount = exchangeAmount;
@@ -105,7 +101,7 @@ public class ViScriptCoinItemServer extends TooltipItems {
      * @param player 目标玩家
      * @return 玩家当前余额
      */
-    private static int getViScriptShopMoney(ServerPlayer player) {
+    private static double getViScriptShopMoney(ServerPlayer player) {
         return ViScriptShopUtil.getMoney(player);
     }
 
@@ -116,7 +112,7 @@ public class ViScriptCoinItemServer extends TooltipItems {
      * @param amount 增加的货币数量
      * @return 是否成功增加
      */
-    private static boolean addViScriptShopMoney(ServerPlayer player, int amount) {
+    private static boolean addViScriptShopMoney(ServerPlayer player, double amount) {
         return ViScriptShopUtil.addMoney(player, amount);
     }
 
@@ -153,11 +149,11 @@ public class ViScriptCoinItemServer extends TooltipItems {
         // 执行 ViScriptShop 功能
         boolean isSneaking = player.isShiftKeyDown();
         int exchangeAmount = isSneaking ? stack.getCount() : 1;
-        int totalValue = coinValue * exchangeAmount;
+        double totalValue = (double) coinValue * exchangeAmount;
 
         try {
             // 获取玩家当前余额
-            int currentBalance = getViScriptShopMoney(serverPlayer);
+            double currentBalance = getViScriptShopMoney(serverPlayer);
 
             // 开始动画
             startBalanceAnimation(serverPlayer, currentBalance, totalValue, exchangeAmount);
@@ -214,7 +210,7 @@ public class ViScriptCoinItemServer extends TooltipItems {
      * @param totalValue     兑换物品的总价值
      * @param exchangeAmount 实际兑换金额
      */
-    private void startBalanceAnimation(ServerPlayer player, int startBalance, int totalValue, int exchangeAmount) {
+    private void startBalanceAnimation(ServerPlayer player, double startBalance, double totalValue, int exchangeAmount) {
         AnimationState state = new AnimationState(startBalance, totalValue, exchangeAmount);
         animationStates.put(player.getUUID(), state);
     }
@@ -251,8 +247,9 @@ public class ViScriptCoinItemServer extends TooltipItems {
                     continue;
                 }
 
-                int currentBalance = state.startBalance + (int)((state.totalValue / 20.0) * state.currentStep);
-                int increment = state.totalValue;
+                String currentBalance = ViScriptShopUtil.formatAnimatedBalance(
+                        state.startBalance, state.totalValue, state.currentStep, state.maxSteps);
+                String increment = ViScriptShopUtil.formatMoney(state.totalValue);
 
                 player.displayClientMessage(Component.translatable("message.shipping_box.viscriptshop.balance_animation",
                         currentBalance,

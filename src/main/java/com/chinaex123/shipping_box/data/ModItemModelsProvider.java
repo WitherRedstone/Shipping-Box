@@ -1,7 +1,7 @@
 package com.chinaex123.shipping_box.data;
 
 import com.chinaex123.shipping_box.ShippingBox;
-import com.chinaex123.shipping_box.init.ModItems;
+import com.chinaex123.shipping_box.common.init.ModItems;
 import net.minecraft.data.PackOutput;
 import net.neoforged.neoforge.client.model.generators.ItemModelProvider;
 import net.neoforged.neoforge.common.data.ExistingFileHelper;

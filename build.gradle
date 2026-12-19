@@ -13,13 +13,28 @@ version = mod_version
 group = mod_group_id
 
 repositories {
-    mavenCentral()
+    clear()
+    maven { name = 'ForgeCDN'; url = 'https://neoforged.forgecdn.net/releases'}
+    maven { name = 'ForgeCDNMojang'; url = 'https://neoforged.forgecdn.net/mojang-meta'}
+    maven { name = 'Mojang'; url = 'https://libraries.minecraft.net/'}
+
     mavenLocal()
     maven {
         url "https://cursemaven.com"
         content {
             includeGroup "curse.maven"
         }
+    }
+    maven {
+        name = "Modrinth"
+        url = "https://api.modrinth.com/maven"
+        content {
+            includeGroup "maven.modrinth"
+        }
+    }
+    maven {
+        name = "Jared's maven"
+        url = "https://maven.blamejared.com/"
     }
 }
 
@@ -86,24 +101,22 @@ configurations {
 dependencies {
     testImplementation "org.junit.jupiter:junit-jupiter:5.10.2"
     testRuntimeOnly "org.junit.platform:junit-platform-launcher"
-    // 联动 - ViScriptShop
-    //localRuntime "curse.maven:ldlib-626676:7658151"
-    //localRuntime "curse.maven:viscriptshop-1408178:7594435"
-    implementation "curse.maven:ldlib-626676:8280846"
-    implementation "curse.maven:viscriptshop-1408178:8318336"
-    // 联动 - 节气
-    //localRuntime "curse.maven:ecliptic-seasons-1118306:7733270"
+
+    // 联动
+    implementation "curse.maven:ldlib-626676:10307243"
+    implementation "curse.maven:viscriptshop-1408178:10415361"
     localRuntime "curse.maven:ecliptic-seasons-1118306:8291973"
 
     // 规则测试
     localRuntime "curse.maven:cloth-config-348521:5729127"
-    localRuntime "curse.maven:tide-884685:8295525" // 潮汐
-    localRuntime "curse.maven:fintastic-supreme-1553548:8143923" // 鳍妙至极
-    localRuntime "curse.maven:quality-food-973932:7653821" // 品质作物
-    localRuntime "curse.maven:kaleidoscope-tavern-1475175:8091783" // 森罗酒馆
+    localRuntime "curse.maven:tide-884685:8295525"
+    localRuntime "curse.maven:fintastic-supreme-1553548:8143923"
+    localRuntime "curse.maven:quality-food-973932:7653821"
+    localRuntime "curse.maven:kaleidoscope-tavern-1475175:8091783"
 
     // 辅助
-    localRuntime "curse.maven:jei-238222:7420587"
+    implementation "curse.maven:jei-238222:9882346"
+    implementation "curse.maven:mezzconfig-1689768:10413293"
     localRuntime "curse.maven:jade-324717:7545219"
     localRuntime "curse.maven:apothic-attributes-898963:7445079"
     localRuntime "curse.maven:placebo-283644:6926281"

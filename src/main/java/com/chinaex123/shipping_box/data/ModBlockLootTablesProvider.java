@@ -1,6 +1,6 @@
 package com.chinaex123.shipping_box.data;
 
-import com.chinaex123.shipping_box.init.ModBlocks;
+import com.chinaex123.shipping_box.common.init.ModBlocks;
 import net.minecraft.core.Holder;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.loot.BlockLootSubProvider;
