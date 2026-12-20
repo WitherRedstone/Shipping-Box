@@ -1,33 +1,27 @@
 package com.chinaex123.shipping_box;
 
-import com.chinaex123.shipping_box.attribute.ModAttributes;
-import com.chinaex123.shipping_box.init.ModBlocks;
-import com.chinaex123.shipping_box.block.entity.AutoShippingBoxBlockEntity;
-import com.chinaex123.shipping_box.init.ModBlockEntities;
-import com.chinaex123.shipping_box.config.CommonConfig;
-import com.chinaex123.shipping_box.event.DynamicPricingManager;
-import com.chinaex123.shipping_box.init.ModCreativeTabs;
-import com.chinaex123.shipping_box.init.ModItems;
-import com.chinaex123.shipping_box.init.ModMenuTypes;
-import com.chinaex123.shipping_box.network.ShippingBoxNetworking;
-import com.chinaex123.shipping_box.web.WebEditorLocalServer;
+import com.chinaex123.shipping_box.common.attribute.ModAttributes;
+import com.chinaex123.shipping_box.common.blockentity.AutoShippingBoxBlockEntity;
+import com.chinaex123.shipping_box.common.command.ModCommands;
+import com.chinaex123.shipping_box.common.config.CommonConfig;
+import com.chinaex123.shipping_box.common.event.DynamicPricingManager;
+import com.chinaex123.shipping_box.common.init.*;
+import com.chinaex123.shipping_box.common.network.ShippingBoxNetworking;
+import com.chinaex123.shipping_box.common.web.WebEditorLocalServer;
 import com.mojang.logging.LogUtils;
 import net.minecraft.resources.Identifier;
 import net.minecraft.server.level.ServerPlayer;
+import net.neoforged.bus.api.IEventBus;
+import net.neoforged.bus.api.SubscribeEvent;
+import net.neoforged.fml.ModContainer;
+import net.neoforged.fml.common.Mod;
 import net.neoforged.fml.config.ModConfig;
 import net.neoforged.neoforge.capabilities.Capabilities;
 import net.neoforged.neoforge.capabilities.RegisterCapabilitiesEvent;
+import net.neoforged.neoforge.common.NeoForge;
+import net.neoforged.neoforge.event.RegisterCommandsEvent;
 import net.neoforged.neoforge.event.entity.player.PlayerEvent;
 import net.neoforged.neoforge.event.server.ServerStoppingEvent;
-
-import net.neoforged.bus.api.IEventBus;
-import net.neoforged.bus.api.SubscribeEvent;
-import net.neoforged.fml.common.Mod;
-import net.neoforged.fml.ModContainer;
-import net.neoforged.neoforge.common.NeoForge;
-
-import com.chinaex123.shipping_box.command.ModCommands;
-import net.neoforged.neoforge.event.RegisterCommandsEvent;
 import net.neoforged.neoforge.transfer.EmptyResourceHandler;
 import org.slf4j.Logger;
 

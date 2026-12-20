@@ -1,10 +1,10 @@
 package com.chinaex123.shipping_box.client.tooltip;
 
 import net.minecraft.core.Holder;
-import com.chinaex123.shipping_box.event.DynamicPricingManager;
-import com.chinaex123.shipping_box.event.ExchangeRecipeManager;
-import com.chinaex123.shipping_box.event.ExchangeRule;
-import com.chinaex123.shipping_box.network.ClientSoldCountCache;
+import com.chinaex123.shipping_box.common.event.DynamicPricingManager;
+import com.chinaex123.shipping_box.common.event.ExchangeRecipeManager;
+import com.chinaex123.shipping_box.common.event.ExchangeRule;
+import com.chinaex123.shipping_box.common.network.ClientSoldCountCache;
 import net.minecraft.ChatFormatting;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.network.chat.Component;

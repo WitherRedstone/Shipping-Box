@@ -3,7 +3,7 @@ package com.chinaex123.shipping_box.client;
 import com.chinaex123.shipping_box.client.screen.AutoShippingBoxScreen;
 import com.chinaex123.shipping_box.client.screen.ShippingBoxScreen;
 import com.chinaex123.shipping_box.ShippingBox;
-import com.chinaex123.shipping_box.init.ModMenuTypes;
+import com.chinaex123.shipping_box.common.init.ModMenuTypes;
 import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
